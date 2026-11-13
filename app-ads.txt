@@ -1,1 +1,3 @@
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# app-ads.txt for voltrixgames.com
+# AdMob publisher line goes below once the publisher ID is confirmed:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
